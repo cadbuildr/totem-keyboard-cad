@@ -1,0 +1,8 @@
+id,statement,rationale,parent,method,category
+TOT-001,"The case shall hold one half of a TOTEM keyboard, left or right, in a top and a bottom part.",Top-level need: remake the version 0.8 case as code that can be changed.,,inspection,functional
+TOT-002,Each half shall hold 19 switches at the positions of the TOTEM circuit board.,The board is made from the original files. tests/test_layout.py.,TOT-001,test,interface
+TOT-003,Each printed part shall have the overall size of the version 0.8 file it replaces within 0.15 mm.,A printed part has to fit the same board and the other half of the same case. tests/test_parts.py.,TOT-001,test,interface
+TOT-004,"The walls shall open for the chosen connection: power switch, TRRS jack or both.",Wireless and wired builds use different parts.,TOT-001,test,interface
+TOT-005,Top and bottom shall close without sharing volume in every variant.,Parts that clash do not close. tests/test_parts.py.,TOT-001,test,interface
+TOT-006,The tented bottom shall take two folding laptop risers and fit the same tops as the flat bottom.,Tilting the halves is a choice made after printing the top.,TOT-001,inspection,functional
+TOT-007,"The switches, keycaps, sockets, board, controller, screws and connectors shall share no volume with the case, keys at rest or pressed.",Parts that clash do not go in. tests/test_assembly.py.,TOT-001,test,interface

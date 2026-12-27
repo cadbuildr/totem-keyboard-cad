@@ -1,0 +1,59 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "totem-keyboard"
+version = "0.1.0"
+description = "Case of the TOTEM 38-key split keyboard in parametric Python CAD: tops, bottoms and tented bottoms for both halves, wireless or wired. Independent remake."
+readme = "README.md"
+license = { text = "CERN-OHL-P-2.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "cadbuildr-foundation>=0.4.2,<0.5.0",
+    "cadbuildr-stdlib>=0.6.5,<0.7",
+    "cadbuildr-electronics>=0.7.4,<0.8",
+    "cadbuildr-keyboards>=0.1.0,<0.2",
+    "cadbuildr-vendor-seeed>=0.1.0,<0.2",
+    "numpy>=2.0",
+]
+
+[dependency-groups]
+# tests; no view needs them
+dev = ["pytest>=8", "cadbuildr-castiron", "manifold3d", "scipy", "trimesh"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["totem_keyboard"]
+
+[tool.cadbuildr.hub]
+description = "Case of the TOTEM 38-key split keyboard: tops, bottoms and tented bottoms for both halves, wireless or wired. Independent remake."
+
+[tool.cadbuildr.project]
+template = "hardware-project"
+
+[tool.cadbuildr.project.site]
+dir = "site"
+
+# What the Hub page installs to run the 3D views.
+[tool.cadbuildr.dependencies]
+cadbuildr-foundation = ">=0.4.2,<0.5.0"
+cadbuildr-stdlib = ">=0.6.5"
+cadbuildr-electronics = ">=0.7.4"
+cadbuildr-keyboards = ">=0.1.0"
+cadbuildr-vendor-seeed = ">=0.1.0"
+numpy = ">=2.0"
+
+[tool.pytest.ini_options]
+addopts = "--tb=short"
+testpaths = ["tests"]
+
+# The CADbuildr libraries come from the Hub's package index.
+[[tool.uv.index]]
+name = "cadbuildr-hub"
+url = "https://hub.cadbuildr.com/pypi/cadbuildr/simple/"
+
+[tool.uv.sources]
+cadbuildr-stdlib = { index = "cadbuildr-hub" }
+cadbuildr-electronics = { index = "cadbuildr-hub" }
+cadbuildr-keyboards = { index = "cadbuildr-hub" }
+cadbuildr-vendor-seeed = { index = "cadbuildr-hub" }

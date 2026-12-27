@@ -1,0 +1,9 @@
+out/
+out_*.txt
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+scripts/
+validation/
+scratch/

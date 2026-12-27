@@ -1,0 +1,18 @@
+@font-face { font-family: 'Archivo'; src: url(fonts/archivo-latin-standard-normal.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: 'Figtree'; src: url(fonts/figtree-latin-wght-normal.woff2) format('woff2'); font-weight: 300 900; font-display: swap; }
+:root {
+  --display: 'Archivo', system-ui, sans-serif; --display-weight: 800; --text: 'Figtree', system-ui, sans-serif; --h-track: -.03em; --h2: clamp(2.2rem, 4vw, 3.7rem);
+  --accent: #c98a00; --accent-deep: #1d1a10; --paper: #f4f0e4; --on-paper: #1d1a10; --code-bg: #1d1a10; --code-ink: #efe8d6; --code-hi: #f0bd2c; --round: 3px;
+}
+h1, h2 { font-stretch: 112%; }
+.first h1 { font-size: clamp(4rem, 10vw, 9.5rem); font-stretch: 125%; line-height: .84; letter-spacing: -.05em; margin-bottom: 1.3rem; }
+.first .say p { font-size: 1.1875rem; max-width: 27rem; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; margin-top: .5rem; }
+.pair button { padding: .5rem .2rem; border-radius: 0; } .pair button + button { margin-left: -1px; }
+.pair button[aria-pressed=true] { background: var(--accent-deep); border-color: var(--accent-deep); color: #fff; }
+.play .checks { grid-template-columns: repeat(3, auto); justify-content: space-between; margin-top: .8rem; } .play .hint { min-height: 3.2em; margin-bottom: .4rem; }
+
+.play .btns { flex-wrap: nowrap; gap: .4rem; } .play .btns button { padding-inline: .7rem; white-space: nowrap; }
+@media (max-width: 860px) { .first h1 { font-size: clamp(3.4rem, 20vw, 5.6rem); } .first .say p { font-size: 1rem; } .first .say { margin-block: 65vh 0; } .play .hint { min-height: 0; } .pair button { min-height: 2.6rem; } .play .checks { grid-template-columns: repeat(3, auto); } }
+@media (max-width: 860px) { .mark i { width: 6px; height: 6px; margin: -3px; box-shadow: none; } .mark i::after { left: 6px; top: 2.5px; width: 8px; } .mark span { left: 13px; font-size: .75rem; } .mark.left i::after { right: 6px; } .mark.left span { right: 13px; } }
+.wrap .lead + p { margin-top: .8rem; }

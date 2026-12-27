@@ -1,0 +1,11 @@
+# Hub page of the project: the hardware-project template.
+models:
+  half: { title: Left half, file: views/half.py, description: "Wireless, with switches, keycaps, controller and battery" }
+  keyboard: { title: Both halves wired, file: views/keyboard.py, description: "Joined by a TRRS cable, with a USB-C cable to the computer" }
+  wireless: { title: Both halves wireless, file: views/keyboard_wireless.py, description: "A battery in each half, no cable between them" }
+  tented: { title: Tented half, file: views/tented.py, description: "The right half on the bottom for folding risers" }
+  both_ports: { title: Top for both connections, file: views/case_both_ports.py, description: "Openings for the power switch and the TRRS jack" }
+
+guidance: |
+  totem_keyboard/layout.py holds one table of keys: change a column there and the
+  plate, the walls and both bottoms follow. A moved key needs a new circuit board.

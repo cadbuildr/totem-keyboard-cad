@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TOTEM, a split keyboard case as code</title>
+<meta name="description" content="The case of the TOTEM split keyboard as parametric CAD code. Pick wireless or wired, flat or tented, and take it apart in 3D.">
+<meta property="og:title" content="TOTEM, a split keyboard case as code">
+<meta property="og:description" content="The case of the TOTEM split keyboard as parametric CAD code. Pick wireless or wired, flat or tented, and take it apart in 3D.">
+<meta property="og:image" content="https://cadbuildr--totem-keyboard.cadbuildr.io/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#dfa90f">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/landmark.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+<a class="skip" href="#record">Skip the 3D tour</a>
+<div class="backdrop" aria-hidden="true"></div>
+<canvas id="stage" tabindex="0" role="img" aria-label="3D model of the TOTEM split keyboard. Drag to turn it."></canvas>
+<div id="marks" aria-hidden="true"></div>
+<p class="wait" role="status">Loading the keyboard</p>
+<header class="bar"><a href="https://hub.cadbuildr.com/projects/cadbuildr/totem-keyboard">CADbuildr</a><a href="#explore">Pick your build</a></header>
+
+<main>
+<div class="story">
+  <section class="first" data-view='{"show":["board_l","reset_l","switch_l","socket_l","screwlow_l","mcu_ble_l","flat_ble_l","foot_l","power_l","top_ble_l","standoff_l","screwtop_l","cap_l","wires_l","board_r","reset_r","switch_r","socket_r","screwlow_r","mcu_ble_r","flat_ble_r","foot_r","power_r","top_ble_r","standoff_r","screwtop_r","cap_r","wires_r"],"near":3.4,"az":-20,"el":36,"at":[0,-1.8,0.4],"span":20,"wide":33,"ground":0.2,"sky":["#f6cf45","#dfa90f"],"ink":["#1d1a10"]}'>
+    <div class="say">
+      <h1>TOTEM</h1>
+      <p>The 38-key split keyboard by GEIST. Here its printed case is written as Python code, with everything that goes inside. Scroll to open it. Drag to turn it.</p>
+    </div>
+  </section>
+  <section data-view='{"show":["board_l","reset_l","switch_l","socket_l","screwlow_l","mcu_ble_l","flat_ble_l","foot_l","power_l","top_ble_l","standoff_l","screwtop_l","wires_l","board_r","reset_r","switch_r","socket_r","screwlow_r","mcu_ble_r","flat_ble_r","foot_r","power_r","top_ble_r","standoff_r","screwtop_r","wires_r"],"near":3.4,"az":0,"el":72,"at":[0,-2,0.4],"span":20,"wide":32,"ground":0.2,"sky":["#efe9da","#cfc3a4"],"ink":["#1f1c14"]}'>
+    <div class="say">
+      <h2>One table of keys</h2>
+      <p>Each column has its own height and its own turn, to follow a finger. The switch plate, the walls and both bottoms are all drawn from that one table.</p>
+      <p>Move a column and the case follows. The circuit board does not: a new key position needs a new board.</p>
+      <dl class="facts"><div><dt>keys on each half</dt><dd class="fig">19</dd></div><div><dt>mm between two rows</dt><dd class="fig">17</dd></div></dl>
+    </div>
+  </section>
+  <section data-view='{"show":["board_l","reset_l","switch_l","socket_l","screwlow_l","mcu_ble_l","flat_ble_l","foot_l","power_l","top_ble_l","standoff_l","screwtop_l","cap_l","wires_l"],"apart":1,"az":-14,"el":7,"at":[-11.8,-1.6,1.95],"span":27,"wide":19,"ground":0,"sky":["#dfe3e4","#aeb8bb"],"ink":["#171c1e"],"marks":[{"text":"M2 × 4","at":[-6.15,-4.08,7.75]},{"text":"Standoffs","at":[-6.15,-4.08,3.0]},{"text":"M2 × 8","at":[-6.15,-4.08,-7.3]},{"text":"Feet","at":[-17.25,1.75,-5.88],"side":"left"}]}'>
+    <div class="say">
+      <h2>Every screw in its place</h2>
+      <p>Four standoffs hang in the top. Short screws hold them from above, longer ones close the bottom from below. The board hangs on the switches.</p>
+      <dl class="facts"><div><dt>screws in each half</dt><dd class="fig">4 + 4</dd></div><div><dt>mm, the round standoffs</dt><dd class="fig">6</dd></div></dl>
+    </div>
+  </section>
+  <section data-view='{"show":["board_l","reset_l","switch_l","socket_l","screwlow_l","mcu_ble_l","flat_ble_l","foot_l","power_l","wires_l"],"az":38,"el":40,"at":[-12.3,-3.6,0.6],"span":8.5,"wide":7.5,"ground":0.1,"sky":["#ead9d2","#c9a497"],"ink":["#26140e"]}'>
+    <div class="say">
+      <h2>Two wires inside</h2>
+      <p>In the wireless build a red and a black wire run from the battery to the pads of the board. The power switch sits on the board and needs no wires.</p>
+      <dl class="facts"><div><dt>mm or less, each wire</dt><dd class="fig">20</dd></div><div><dt>halves, each with a battery</dt><dd class="fig">2</dd></div></dl>
+    </div>
+  </section>
+  <section data-view='{"show":["board_l","reset_l","switch_l","socket_l","screwlow_l","mcu_usb_l","flat_usb_l","foot_l","jack_l","top_usb_l","standoff_l","screwtop_l","cap_l","usb_l","board_r","reset_r","switch_r","socket_r","screwlow_r","mcu_usb_r","flat_usb_r","foot_r","jack_r","top_usb_r","standoff_r","screwtop_r","cap_r","trrs"],"az":164,"el":30,"at":[0,2.2,0.4],"span":27,"wide":45,"ground":0.2,"sky":["#c9d8d2","#7fa396"],"ink":["#0f211c"]}'>
+    <div class="say">
+      <h2>With a cable or without</h2>
+      <p>The wired build joins its halves with a TRRS cable and has a USB-C cable to the computer. The wireless build has a battery and a power switch in each half.</p>
+      <p>Never plug in the TRRS cable while a battery is connected. It can damage the controllers.</p>
+    </div>
+  </section>
+  <section data-view='{"show":["board_l","reset_l","switch_l","socket_l","screwlow_l","mcu_ble_l","tent_ble_l","tentfoot_l","riser_l","power_l","top_ble_l","standoff_l","screwtop_l","cap_l","wires_l","board_r","reset_r","switch_r","socket_r","screwlow_r","mcu_ble_r","tent_ble_r","tentfoot_r","riser_r","power_r","top_ble_r","standoff_r","screwtop_r","cap_r","wires_r"],"near":3.4,"az":-24,"el":-38,"at":[0,-2,0.2],"span":20,"wide":33,"ground":0,"sky":["#ecd9cf","#cf9f86"],"ink":["#2b160c"]}'>
+    <div class="say">
+      <h2>Flat or tented</h2>
+      <p>The second bottom has room for two folding laptop risers in each half. Fold them out and the keyboard stands at an angle.</p>
+      <p>They are drawn folded in, the way you carry it.</p>
+      <dl class="facts"><div><dt>risers</dt><dd class="fig">4</dd></div><div><dt>rubber feet</dt><dd class="fig">10</dd></div></dl>
+    </div>
+  </section>
+  <section id="explore" class="play" data-view='{"free":true,"near":3.4,"show":["board_l","reset_l","switch_l","socket_l","screwlow_l","mcu_ble_l","flat_ble_l","foot_l","power_l","top_ble_l","standoff_l","screwtop_l","cap_l","wires_l","board_r","reset_r","switch_r","socket_r","screwlow_r","mcu_ble_r","flat_ble_r","foot_r","power_r","top_ble_r","standoff_r","screwtop_r","cap_r","wires_r"],"az":-20,"el":36,"at":[0,-1.8,0.4],"span":24,"wide":52,"ground":0.2,"sky":["#c3d3da","#8da8b4"],"ink":["#121b1f"]}'>
+    <div class="sheet">
+      <h2>Your build</h2>
+      <p class="hint" id="info" aria-live="polite"></p>
+      <div class="pair" role="group" aria-label="Connection"><button data-conn="ble" aria-pressed="true">Wireless</button><button data-conn="usb" aria-pressed="false">Wired</button></div>
+      <div class="pair" role="group" aria-label="Bottom"><button data-bottom="flat" aria-pressed="true">Flat</button><button data-bottom="tent" aria-pressed="false">Tented</button></div>
+      <div class="pair" role="group" aria-label="Halves"><button data-halves="both" aria-pressed="true">Both halves</button><button data-halves="left" aria-pressed="false">Left half</button></div>
+      <div class="checks">
+        <label><input type="checkbox" id="cables" checked>Cables</label>
+        <label><input type="checkbox" id="caps" checked>Keycaps</label>
+        <label><input type="checkbox" id="tops" checked>Case top</label>
+      </div>
+      <div class="btns"><button id="apart" aria-pressed="false">Take apart</button><button data-zoom="1.4" aria-label="Zoom in">Closer</button><button data-zoom=".72" aria-label="Zoom out">Further</button></div>
+      <div hidden><input type="checkbox" data-layer="board_l"><input type="checkbox" data-layer="board_r"><input type="checkbox" data-layer="cap_l"><input type="checkbox" data-layer="cap_r"><input type="checkbox" data-layer="flat_ble_l"><input type="checkbox" data-layer="flat_ble_r"><input type="checkbox" data-layer="flat_usb_l"><input type="checkbox" data-layer="flat_usb_r"><input type="checkbox" data-layer="foot_l"><input type="checkbox" data-layer="foot_r"><input type="checkbox" data-layer="jack_l"><input type="checkbox" data-layer="jack_r"><input type="checkbox" data-layer="mcu_ble_l"><input type="checkbox" data-layer="mcu_ble_r"><input type="checkbox" data-layer="mcu_usb_l"><input type="checkbox" data-layer="mcu_usb_r"><input type="checkbox" data-layer="power_l"><input type="checkbox" data-layer="power_r"><input type="checkbox" data-layer="reset_l"><input type="checkbox" data-layer="reset_r"><input type="checkbox" data-layer="riser_l"><input type="checkbox" data-layer="riser_r"><input type="checkbox" data-layer="screwlow_l"><input type="checkbox" data-layer="screwlow_r"><input type="checkbox" data-layer="screwtop_l"><input type="checkbox" data-layer="screwtop_r"><input type="checkbox" data-layer="socket_l"><input type="checkbox" data-layer="socket_r"><input type="checkbox" data-layer="standoff_l"><input type="checkbox" data-layer="standoff_r"><input type="checkbox" data-layer="switch_l"><input type="checkbox" data-layer="switch_r"><input type="checkbox" data-layer="tent_ble_l"><input type="checkbox" data-layer="tent_ble_r"><input type="checkbox" data-layer="tent_usb_l"><input type="checkbox" data-layer="tent_usb_r"><input type="checkbox" data-layer="tentfoot_l"><input type="checkbox" data-layer="tentfoot_r"><input type="checkbox" data-layer="top_ble_l"><input type="checkbox" data-layer="top_ble_r"><input type="checkbox" data-layer="top_usb_l"><input type="checkbox" data-layer="top_usb_r"><input type="checkbox" data-layer="trrs"><input type="checkbox" data-layer="usb_l"><input type="checkbox" data-layer="wires_l"><input type="checkbox" data-layer="wires_r"></div>
+    </div>
+  </section>
+</div>
+
+<div class="paper" id="record">
+  <section class="wrap two">
+    <div><h2>What to print</h2>
+      <p class="lead">One top and one bottom for each half.</p>
+      <p>Nobody has printed this version yet, and it has not been tried with a real circuit board. Print one half first.</p></div>
+    <div class="scroll" style="margin-top:0" tabindex="0" role="region" aria-label="Printed parts"><table>
+      <thead><tr><th>Printed part</th><th class="n">Pieces</th></tr></thead>
+      <tbody>
+        <tr><th>Case top, left and right</th><td class="n">2</td></tr>
+        <tr><th>Flat bottom, left and right</th><td class="n">2</td></tr>
+        <tr><th>or tented bottom, left and right</th><td class="n">2</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section class="wrap two">
+    <div><h2>What to buy</h2>
+      <p class="lead">For both halves. The <a href="https://github.com/GEIGEIGEIST/TOTEM">original project</a> has the board files and the build guide.</p>
+      <p>The build guide lists M2 × 6 screws for both sides. The two lengths here are our choice, so that both screws hold in the standoff.</p>
+      <h3 style="margin-top:2.4rem">What is not here</h3>
+      <ul class="list"><li>The diodes are not modelled.</li><li>The artwork on the original case is left out.</li><li>Cable routes and the TRRS cable length are chosen here.</li></ul></div>
+    <div class="scroll" style="margin-top:0" tabindex="0" role="region" aria-label="Parts to buy"><table>
+      <thead><tr><th>Part</th><th class="n">Wireless</th><th class="n">Wired</th></tr></thead>
+      <tbody>
+        <tr><th>TOTEM circuit board, 1.6 mm</th><td class="n">2</td><td class="n">2</td></tr>
+        <tr><th>Kailh Choc v1 switch</th><td class="n">38</td><td class="n">38</td></tr>
+        <tr><th>Keycap for Choc v1, 1u</th><td class="n">38</td><td class="n">38</td></tr>
+        <tr><th>Kailh Choc hot-swap socket, optional</th><td class="n">38</td><td class="n">38</td></tr>
+        <tr><th>Diode 1N4148W</th><td class="n">38</td><td class="n">38</td></tr>
+        <tr><th>Seeed XIAO nRF52840</th><td class="n">2</td><td class="n">–</td></tr>
+        <tr><th>Seeed XIAO RP2040</th><td class="n">–</td><td class="n">2</td></tr>
+        <tr><th>Push button SKHLLCA010, reset</th><td class="n">2</td><td class="n">2</td></tr>
+        <tr><th>Slide switch MSK12C02, power</th><td class="n">2</td><td class="n">–</td></tr>
+        <tr><th>LiPo cell, 22 × 15 × 7.5 mm at most</th><td class="n">2</td><td class="n">–</td></tr>
+        <tr><th>Silicone wire 28 AWG, 20 mm, red</th><td class="n">2</td><td class="n">–</td></tr>
+        <tr><th>Silicone wire 28 AWG, 20 mm, black</th><td class="n">2</td><td class="n">–</td></tr>
+        <tr><th>TRRS jack PJ320A</th><td class="n">–</td><td class="n">2</td></tr>
+        <tr><th>TRRS cable, 300 mm or longer</th><td class="n">–</td><td class="n">1</td></tr>
+        <tr><th>USB-C cable</th><td class="n">1</td><td class="n">1</td></tr>
+        <tr><th>Round standoff M2 × 6</th><td class="n">8</td><td class="n">8</td></tr>
+        <tr><th>Countersunk screw M2 × 4</th><td class="n">8</td><td class="n">8</td></tr>
+        <tr><th>Countersunk screw M2 × 8</th><td class="n">8</td><td class="n">8</td></tr>
+        <tr><th>Rubber foot 8.5 mm, flat or tented</th><td class="n">8 or 10</td><td class="n">8 or 10</td></tr>
+        <tr><th>Folding laptop riser, tented only</th><td class="n">4</td><td class="n">4</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section class="wrap two">
+    <div><h2>It is all code</h2>
+      <p class="lead">Pick a half, a connection and a bottom. There is also a top with openings for both the power switch and the TRRS jack.</p></div>
+    <div>
+<pre style="margin-top:0" tabindex="0"><code><b>from</b> cadbuildr.foundation <b>import</b> show
+<b>from</b> totem_keyboard <b>import</b> CaseTop, Half, Keyboard
+
+show(Keyboard(connection="USB"))
+show(Half(side="right", bottom="tented"))
+show(Half(cables=False))
+
+<i># power switch and TRRS jack, wider standoffs</i>
+show(CaseTop(side="left", connection="TRX", standoff_d=3.6))</code></pre></div>
+  </section>
+
+  <div class="end"><section class="wrap">
+    <h2>Designed by GEIST</h2>
+    <p class="lead">TOTEM is the work of GEIST, who shares <a href="https://github.com/GEIGEIGEIST/TOTEM">the original files</a> under CERN-OHL-P-2.0. Bert Plasschaert contributed the tented bottoms. This is an independent remake of the case, under the same licence.</p>
+    <div class="btns"><a class="btn main" href="https://hub.cadbuildr.com/projects/cadbuildr/totem-keyboard">Open on CADbuildr Hub</a><a class="btn" href="https://github.com/cadbuildr/totem-keyboard-cad">Code on GitHub</a><a class="btn" href="#explore">Back to the keyboard</a></div>
+    <footer class="foot"><span>Built with CADbuildr. Not made or endorsed by the authors of TOTEM.</span><a href="https://cadbuildr.com">cadbuildr.com</a></footer>
+  </section></div>
+</div>
+</main>
+
+<script id="model" type="application/json">{"layers":{"board_l":{"src":"assets/models/board_l.glb"},"board_r":{"src":"assets/models/board_r.glb"},"cap_l":{"src":"assets/models/cap_l.glb"},"cap_r":{"src":"assets/models/cap_r.glb"},"flat_ble_l":{"src":"assets/models/flat_ble_l.glb"},"flat_ble_r":{"src":"assets/models/flat_ble_r.glb"},"flat_usb_l":{"src":"assets/models/flat_usb_l.glb"},"flat_usb_r":{"src":"assets/models/flat_usb_r.glb"},"foot_l":{"src":"assets/models/foot_l.glb"},"foot_r":{"src":"assets/models/foot_r.glb"},"jack_l":{"src":"assets/models/jack_l.glb"},"jack_r":{"src":"assets/models/jack_r.glb"},"mcu_ble_l":{"src":"assets/models/mcu_ble_l.glb"},"mcu_ble_r":{"src":"assets/models/mcu_ble_r.glb"},"mcu_usb_l":{"src":"assets/models/mcu_usb_l.glb"},"mcu_usb_r":{"src":"assets/models/mcu_usb_r.glb"},"power_l":{"src":"assets/models/power_l.glb"},"power_r":{"src":"assets/models/power_r.glb"},"reset_l":{"src":"assets/models/reset_l.glb"},"reset_r":{"src":"assets/models/reset_r.glb"},"riser_l":{"src":"assets/models/riser_l.glb"},"riser_r":{"src":"assets/models/riser_r.glb"},"screwlow_l":{"src":"assets/models/screwlow_l.glb"},"screwlow_r":{"src":"assets/models/screwlow_r.glb"},"screwtop_l":{"src":"assets/models/screwtop_l.glb"},"screwtop_r":{"src":"assets/models/screwtop_r.glb"},"socket_l":{"src":"assets/models/socket_l.glb"},"socket_r":{"src":"assets/models/socket_r.glb"},"standoff_l":{"src":"assets/models/standoff_l.glb"},"standoff_r":{"src":"assets/models/standoff_r.glb"},"switch_l":{"src":"assets/models/switch_l.glb"},"switch_r":{"src":"assets/models/switch_r.glb"},"tent_ble_l":{"src":"assets/models/tent_ble_l.glb"},"tent_ble_r":{"src":"assets/models/tent_ble_r.glb"},"tent_usb_l":{"src":"assets/models/tent_usb_l.glb"},"tent_usb_r":{"src":"assets/models/tent_usb_r.glb"},"tentfoot_l":{"src":"assets/models/tentfoot_l.glb"},"tentfoot_r":{"src":"assets/models/tentfoot_r.glb"},"top_ble_l":{"src":"assets/models/top_ble_l.glb"},"top_ble_r":{"src":"assets/models/top_ble_r.glb"},"top_usb_l":{"src":"assets/models/top_usb_l.glb"},"top_usb_r":{"src":"assets/models/top_usb_r.glb"},"trrs":{"src":"assets/models/trrs.glb"},"usb_l":{"src":"assets/models/usb_l.glb"},"wires_l":{"src":"assets/models/wires_l.glb"},"wires_r":{"src":"assets/models/wires_r.glb"}},"materials":{"#1b1b1b":{"color":"#434349","roughness":0.6},"#e9e2d0":{"color":"#efe8d6","roughness":0.72},"#d9cfb8":{"color":"#ddd2b8","roughness":0.75},"#2a2a2e":{"color":"#2b2b30","roughness":0.6},"#e6b412":{"color":"#e8b10a","roughness":0.55},"#4a4a4e":{"color":"#4c4c50","roughness":0.9}},"ground":{"z":-0.42,"r":25,"color":"#1d1a10"},"mid":[0,0,0],"reach":45,"shadowReach":30,"bounce":"#cfc8b8","elMin":-75,"sun":[-40,52],"exposure":1.05,"fov":24}</script>
+<script type="module" src="assets/landmark.js"></script>
+<script type="module" src="assets/totem.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+find_number,part_number,description,quantity,unit,make,material,variant,notes
+1,TOT-101,"Case top, left and right",2,ea,make,printed plastic,all,CaseTop
+2,TOT-102,"Case bottom, left and right",2,ea,make,printed plastic,flat,CaseBottom
+3,TOT-103,"Tented bottom, left and right",2,ea,make,printed plastic,tented,TentedBottom
+4,TOT-201,TOTEM circuit board 1.6 mm,2,ea,buy,,all,"cadbuildr.keyboards.KeyboardBoard, bare; made from the original project's files"
+5,TOT-202,Kailh Choc v1 (PG1350) switch,38,ea,buy,,all,cadbuildr.keyboards.ChocV1Switch
+6,TOT-203,"MBK keycap 1u, or another 1u cap for Choc v1",38,ea,buy,,all,cadbuildr.keyboards.MBKKeycap; 18 x 17 mm key pitch
+7,TOT-204,Kailh Choc hot-swap socket,38,ea,buy,,all,cadbuildr.keyboards.ChocHotswapSocket; optional
+8,TOT-205,1N4148W diode SOD-123,38,ea,buy,,all,cadbuildr.electronics CatalogPart(1N4148W); not in the 3D model
+9,TOT-206,Seeed XIAO nRF52840,2,ea,buy,,BLE,cadbuildr.vendors.seeed.XIAOnRF52840; also for a build with both openings
+10,TOT-207,Seeed XIAO RP2040,2,ea,buy,,USB,cadbuildr.vendors.seeed.XIAORP2040
+11,TOT-208,Alps SKHLLCA010 push button,2,ea,buy,,all,reset; drawn in this project from the Alps Alpine data sheet
+12,TOT-209,MSK12C02 slide switch,2,ea,buy,,BLE,power; drawn in this project from the Shou Han data sheet
+13,TOT-210,"LiPo cell 3.7 V, 22 x 15 x 7.5 mm at most",2,ea,buy,,BLE,no maker named; drawn in this project at its largest size
+14,TOT-211,PJ320A TRRS jack,2,ea,buy,,USB,cadbuildr.electronics.components.AudioJack
+15,TOT-212,"TRRS cable, 3.5 mm plugs, 300 mm or longer",1,ea,buy,,USB,cadbuildr.electronics.cables trrs-cable; length chosen here for halves 240 mm apart
+16,TOT-213,USB-C cable,1,ea,buy,,all,"cadbuildr.electronics.cables usb-c-cable; to the computer, or to charge; the plug and a short end are in the 3D model of the wired build"
+17,TOT-214,"Silicone wire 28 AWG, red, 20 mm",2,ea,buy,,BLE,"cadbuildr.electronics.cables silicone-1c-awg28; comes with the battery, shorten it; section chosen here"
+18,TOT-215,"Silicone wire 28 AWG, black, 20 mm",2,ea,buy,,BLE,"cadbuildr.electronics.cables silicone-1c-awg28; comes with the battery, shorten it; section chosen here"
+19,TOT-216,"M2 x 6 round standoff, threaded through",8,ea,buy,,all,"cadbuildr.electronics.RoundStandoff(M2, 6); up to 3.2 mm outside"
+20,TOT-217,M2 x 4 countersunk screw,8,ea,buy,,all,"cadbuildr.stdlib CountersunkSlottedScrew(M2, 4); from above; length chosen here, the build guide lists M2 x 6"
+21,TOT-218,M2 x 8 countersunk screw,8,ea,buy,,all,"cadbuildr.stdlib CountersunkSlottedScrew(M2, 8); from below; length chosen here, the build guide lists M2 x 6"
+22,TOT-219,Rubber foot 8.5 mm,8,ea,buy,,flat,"no maker named, drawn in this project"
+23,TOT-220,Rubber foot 8.5 mm,10,ea,buy,,tented,"no maker named, drawn in this project"
+24,TOT-221,Folding laptop riser,4,ea,buy,,tented,"58 x 16 mm recess, adhesive; no maker named, drawn in this project folded flat"

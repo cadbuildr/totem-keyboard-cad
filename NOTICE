@@ -1,0 +1,16 @@
+TOTEM keyboard case (CADbuildr edition)
+Copyright 2026 CADbuildr
+
+An independent remake, as parametric Python CAD, of the version 0.8 case of the
+TOTEM split keyboard: https://github.com/GEIGEIGEIST/TOTEM
+commit 410e566dd47466c0b69279f0d4b3646998c663d4.
+
+TOTEM is Copyright (c) 2022 GEIST, licensed under the CERN Open Hardware
+Licence Version 2 - Permissive. Its README credits Freya and Bubbleology for
+help with the case and Marco "Bob" for the circuit board. The tented bottoms
+were contributed to TOTEM by Bert Plasschaert.
+
+This remake is not made or endorsed by them. Sizes are measured from the
+published STEP files and the circuit board layout; no original file is bundled,
+and the TOTEM artwork on the case is left out.
+Licensed under CERN-OHL-P-2.0; see LICENSE.
