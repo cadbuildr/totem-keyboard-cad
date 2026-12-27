@@ -50,7 +50,7 @@ testpaths = ["tests"]
 # The CADbuildr libraries come from the Hub's package index.
 [[tool.uv.index]]
 name = "cadbuildr-hub"
-url = "https://hub.cadbuildr.com/pypi/cadbuildr/simple/"
+url = "https://hub.cadbuildr.com/pypi/cadbuildr/simple"
 
 [tool.uv.sources]
 cadbuildr-stdlib = { index = "cadbuildr-hub" }
